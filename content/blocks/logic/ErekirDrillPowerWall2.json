@@ -6,7 +6,7 @@
 
     //campaign,
 
-	"requirements": ["silicon/900"],
+	"requirements": ["silicon/400"],
     "category": "production",
 	"research": {
 		"parent": "ErekirDrillSilicanWall4",
