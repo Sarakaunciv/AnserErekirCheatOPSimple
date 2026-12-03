@@ -6,12 +6,12 @@
 
     //campaign,
 
-	"requirements": ["silicon/90"],
+	"requirements": [],
     "category": "effect",
 	"research": {
 		"parent": "SilicanDuplicator",
 		"requirements": [
-		    "silicon/90",
+		    "silicon/100",
 		]
 	},
 	
