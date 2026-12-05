@@ -15,7 +15,7 @@
 	//specs,
 
 	"size": 9,
-	"health": 9200,
+	"health": 40500,
 	"buildTime": 600,
 	
 	"itemCapacity": 100,

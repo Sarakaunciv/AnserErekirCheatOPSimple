@@ -1,34 +1,44 @@
 {
-    //details,
+	//details,
 
-    "type": "HeatCrafter",
-    "name": "ErekirOverCyanogen",
+	"type": "HeatCrafter",
+	"name": "ErekirOverCyanogen",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power. Can overheat",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["silicon/300","beryllium/400","carbide/100"],
-    "category": "liquid",
+	"category": "liquid",
 	"research": {
 		"parent": "ErekirDOzone",
 		"requirements": ["silicon/6000","beryllium/8000","carbide/500"],
 		"objectives": ["cyanogen"]
 	},
 	
-    //specs,
+	//specs,
 
-    "size": 5,
-    "canOverdrive": false,
-	"health": 6300,
+	"size": 5,
+	"canOverdrive": false,
+	"health": 12500,
 	
 	"hasPower": true,
 	"hasLiquids": true,
 	"hasItems": false,
 	
+	"conductivePower": true,
 	"liquidCapacity": 600,
 	
 	"heatRequirement": 100,
 	"maxEfficiency": 10,
 	
-	"consumes": {"power": 4},
+	"consumes": {"power": 200},
 	"outputLiquid": "cyanogen/1",
+	
+	"drawer": {
+		"type":"DrawMulti",
+		"drawers":[
+			"DrawDefault",
+			"DrawHeatInput",
+		]
+	},
 }

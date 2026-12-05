@@ -1,20 +1,20 @@
 {
-    //details,
+	//details,
 
-    "type": "PowerNode",
-    "name": "ErekirPowerNode",
+	"type": "PowerNode",
+	"name": "ErekirPowerNode",
 	"description": "Not over power just normal.",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["silicon/10","beryllium/10"],
-    "category": "power",
-    "research": "beam-node",
+	"category": "power",
+	"research": "beam-node",
 	
-    //specs,
+	//specs,
 
-    "size": 2,
-	"health": 500,
+	"size": 2,
+	"health": 400,
 	
 	"laserRange": 20,
 	"maxNodes": 30,

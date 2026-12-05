@@ -1,28 +1,29 @@
 
 {
-    //details,
+	//details,
 
-    "type": "HeatConductor",
-    "name": "ErekirSmallHeatWay",
+	"type": "HeatConductor",
+	"name": "ErekirSmallHeatWay",
 	"description": "Not over power just normal.",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["silicon/10","tungsten/10"],
-    "category": "crafting",
-    "research": "heat-redirector",
+	"category": "crafting",
+	"research": "heat-redirector",
 	
-    //specs,
+	//specs,
 
-    "size": 1,
-	"health": 600,
+	"size": 1,
+	"health": 100,
 	
-	"drawer": {"type": "DrawMulti",
-	"drawers": [
-	"DrawDefault",
-	"DrawHeatOutput",
-	{"type": "DrawHeatInput",
-	"suffix": "-heat",
-	}	]	},
+	"drawer": {
+		"type":"DrawMulti",
+		"drawers":[
+			"DrawDefault",
+			"DrawHeatOutput",
+			"DrawHeatInput",
+		]
+	},
 	"regionRotated1": 1,
 }

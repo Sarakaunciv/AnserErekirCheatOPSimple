@@ -1,34 +1,44 @@
 {
-    //details,
+	//details,
 
-    "type": "HeatCrafter",
-    "name": "ErekirOverNitrogen",
+	"type": "HeatCrafter",
+	"name": "ErekirOverNitrogen",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power. Can overheat",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["silicon/300","beryllium/300","oxide/100"],
-    "category": "liquid",
+	"category": "liquid",
 	"research": {
 		"parent": "ErekirDOzone",
 		"requirements": ["silicon/6000","beryllium/6000","oxide/500"],
 		"objectives": ["nitrogen"]
 	},
 	
-    //specs,
+	//specs,
 
-    "size": 4,
-    "canOverdrive": false,
-	"health": 4500,
+	"size": 4,
+	"canOverdrive": false,
+	"health": 8000,
 	
 	"hasPower": true,
 	"hasLiquids": true,
 	"hasItems": false,
 	
+	"conductivePower": true,
 	"liquidCapacity": 600,
 	
 	"heatRequirement": 90,
 	"maxEfficiency": 10,
 	
-	"consumes": {"power": 2},
+	"consumes": {"power": 150},
 	"outputLiquid": "nitrogen/1",
+	
+	"drawer": {
+		"type":"DrawMulti",
+		"drawers":[
+			"DrawDefault",
+			"DrawHeatInput",
+		]
+	},
 }

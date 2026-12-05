@@ -1,20 +1,20 @@
 {
-    //details,
+	//details,
 
-    "type": "HeatProducer",
-    "name": "ErekirLargeElectricHeater",
+	"type": "HeatProducer",
+	"name": "ErekirLargeElectricHeater",
 	"description": "Not over power just normal.",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["beryllium/150","tungsten/150","oxide/150"],
-    "category": "crafting",
-    "research": "electric-heater",
+	"category": "crafting",
+	"research": "electric-heater",
 	
-    //specs,
+	//specs,
 
-    "size": 3,
-	"health": 690,
+	"size": 3,
+	"health": 900,
 	
 	"hasPower": true,
 	"hasLiquids": false,

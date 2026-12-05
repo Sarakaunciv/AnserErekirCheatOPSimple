@@ -1,25 +1,25 @@
 {
-    //details,
+	//details,
 
-    "type": "BeamDrill",
-    "name": "ErekirDrillPowerWall2",
+	"type": "BeamDrill",
+	"name": "ErekirDrillPowerWall2",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["silicon/400"],
-    "category": "production",
+	"category": "production",
 	"research": {
 		"parent": "ErekirDrillSilicanWall4",
 		"requirements": [
-		    "silicon/1000000",
+			"silicon/1000000",
 		]
 	},
 	
-    //specs,
+	//specs,
 
-    "size": 2,
-    "canOverdrive": false,
-	"health": 1800,
+	"size": 2,
+	"canOverdrive": false,
+	"health": 2000,
 	
 	"optionalBoostIntensity": 1,
 	

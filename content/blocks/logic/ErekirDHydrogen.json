@@ -1,24 +1,25 @@
 {
-    //details,
+	//details,
 
-    "type": "GenericCrafter",
-    "name": "ErekirDHydrogen",
+	"type": "GenericCrafter",
+	"name": "ErekirDHydrogen",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["graphite/15","silicon/15","beryllium/30","tungsten/20"],
-    "category": "liquid",
+	"category": "liquid",
 	"research": {
 		"parent": "DuplicateWaterSilican",
 		"requirements": ["graphite/300","silicon/300","beryllium/600","tungsten/400"],
 		"objectives": ["hydrogen"]
 	},
 	
-    //specs,
+	//specs,
 
-    "size": 1,
-    "canOverdrive": false,
-	"health": 400,
+	"size": 1,
+	"canOverdrive": false,
+	"health": 500,
 	
 	"hasPower": true,
 	"hasLiquids": true,
@@ -28,6 +29,6 @@
 	"liquidCapacity": 600,
 	
 	"craftTime": 60,
-	"consumes": {"power": 1},
+	"consumes": {"power": 150},
 	"outputLiquid": "hydrogen/10",
 }

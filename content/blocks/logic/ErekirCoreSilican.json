@@ -1,24 +1,24 @@
 {
-    //details,
+	//details,
 
-    "type": "CoreBlock",
-    "name": "ErekirCoreSilican",
+	"type": "CoreBlock",
+	"name": "ErekirCoreSilican",
 
-    //campaign,
+	//campaign,
 
 	"requirements": [],
-    "category": "effect",
+	"category": "effect",
 	"research": {
 		"parent": "SilicanDuplicator",
 		"requirements": [
-		    "silicon/100",
+			"silicon/100",
 		]
 	},
 	
-    //specs,
+	//specs,
 
-    "size": 8,
-	"health": 36000,
+	"size": 8,
+	"health": 64000,
 	"itemCapacity": 400000,
 	"unitCapModifier": 45,
 	"unitType": "Sieri",

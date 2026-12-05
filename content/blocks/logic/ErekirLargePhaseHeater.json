@@ -1,20 +1,20 @@
 {
-    //details,
+	//details,
 
-    "type": "HeatProducer",
-    "name": "ErekirLargePhaseHeater",
+	"type": "HeatProducer",
+	"name": "ErekirLargePhaseHeater",
 	"description": "Not over power just normal.",
 
-    //campaign,
+	//campaign,
 
 	"requirements": ["beryllium/150","oxide/150","carbide/150"],
-    "category": "crafting",
-    "research": "phase-heater",
+	"category": "crafting",
+	"research": "phase-heater",
 	
-    //specs,
+	//specs,
 
-    "size": 3,
-	"health": 855,
+	"size": 3,
+	"health": 900,
 	
 	"hasPower": false,
 	"hasLiquids": false,

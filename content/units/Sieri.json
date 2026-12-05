@@ -23,6 +23,7 @@
 	"envDisabled": 0,
 	"fogRadius": 0,
 	
+	"physics": false,
 	"isEnemy": false,
 	"targetable": false,
 	"hittable": false,
