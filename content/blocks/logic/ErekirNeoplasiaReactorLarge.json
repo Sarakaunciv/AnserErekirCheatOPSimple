@@ -19,7 +19,7 @@
 	"buildTime": 1200,
 	
 	"itemCapacity": 100,
-	"liquidCapacity":600,
+	"liquidCapacity": 600,
 	"canOverdrive": false,
 	
 	"consumes": {

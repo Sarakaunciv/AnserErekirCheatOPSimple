@@ -19,7 +19,7 @@
 	"buildTime": 600,
 	
 	"itemCapacity": 100,
-	"liquidCapacity":600,
+	"liquidCapacity": 600,
 	"canOverdrive": false,
 	
 	"consumes": {
@@ -40,8 +40,8 @@
 	"ambientSoundVolume": 1,
 
 	"drawer": {
-		"type":"DrawMulti",
-		"drawers":[
+		"type": "DrawMulti",
+		"drawers": [
 			"DrawDefault",
 			"DrawHeatInput",
 			{

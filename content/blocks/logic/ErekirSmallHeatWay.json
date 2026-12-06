@@ -18,8 +18,8 @@
 	"health": 100,
 	
 	"drawer": {
-		"type":"DrawMulti",
-		"drawers":[
+		"type": "DrawMulti",
+		"drawers": [
 			"DrawDefault",
 			"DrawHeatOutput",
 			"DrawHeatInput",
